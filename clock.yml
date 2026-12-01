@@ -1,0 +1,10 @@
+clock:
+  layouts:
+    6:
+      name: clock
+      gui:
+      x: 100
+      y: 100
+      pixel:
+        x: 0
+        y: 0

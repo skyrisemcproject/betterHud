@@ -1,0 +1,6 @@
+afk_hud:
+  layouts:
+    1:
+      name: afk_panel
+      x: 50
+      y: 100

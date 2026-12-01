@@ -1,0 +1,10 @@
+tps:
+  layouts:
+    17:
+      name: tps
+      gui:
+      x: 100
+      y: 0
+      pixel:
+        x: 0
+        y: -60

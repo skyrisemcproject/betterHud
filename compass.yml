@@ -1,0 +1,68 @@
+compass:
+  type: circle
+  default: true
+  file:
+    n: 
+      name: "compass/n.png"
+      x: 3
+      y: 5
+    s: 
+      name: "compass/s.png"
+      x: 3
+      y: 5
+    w: 
+      name: "compass/w.png"
+      x: 3
+      y: 5
+    e: 
+      name: "compass/e.png"
+      x: 3
+      y: 5
+    nw: 
+      name: "compass/nw.png"
+      x: 3
+      y: 9
+    ne: 
+      name: "compass/ne.png"
+      x: 3
+      y: 9
+    sw: 
+      name: "compass/sw.png"
+      x: 3
+      y: 9
+    se: 
+      name: "compass/se.png"
+      x: 3
+      y: 9
+    point: 
+      name: "compass/point.png"
+      x: 5
+      y: -8
+    chain:
+      name: "compass/chain.png"
+      x: 3
+      y: 12
+    custom-icon:
+      spawn:
+        name: "compass/spawn.png"
+        x: 3
+        y: -15
+      home:
+        name: "compass/home.png"
+        x: 3
+        y: -15
+      death:
+        name: "compass/death.png"
+        x: 3
+        y: -15
+  scale: 1
+  scale-equation: 1 - t/20
+  length: 10
+  space: 2
+  gui:
+    x: 51
+    y: 4
+  pixel:
+    x: 80
+    y: 21
+  apply-opacity: true

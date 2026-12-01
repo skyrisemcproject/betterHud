@@ -1,0 +1,14 @@
+popups: []
+huds: []
+compasses: []
+locations:
+- name: home
+  icon: home
+  location:
+    x: 343.0
+    y: 77.0
+    z: 49.0
+    world:
+      name: world
+    yaw: 0.0
+    pitch: 0.0

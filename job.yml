@@ -1,0 +1,10 @@
+job:
+  layouts:
+    6:
+      name: job
+      gui:
+      x: 100
+      y: 100
+      pixel:
+        x: 0
+        y: 0

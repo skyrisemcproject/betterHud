@@ -1,0 +1,10 @@
+whitelists:
+  layouts:
+    1:
+      name: whitelists
+      gui:
+      x: 100
+      y: 0
+      pixel:
+        x: 0
+        y: -60

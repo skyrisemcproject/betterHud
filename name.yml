@@ -1,0 +1,10 @@
+name:
+  layouts:
+    3:
+      name: name
+      gui:
+      x: 0
+      y: 0
+      pixel:
+        x: 0
+        y: -60
