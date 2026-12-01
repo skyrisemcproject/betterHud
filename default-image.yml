@@ -1,0 +1,148 @@
+absorp:
+  type: single
+  file: bars/absorp.png
+
+acompass:
+  type: single
+  file: compass/acompass.png
+
+absorp_bar:
+  type: single
+  file: bars/absorp_bar.png
+
+top:
+  type: single
+  file: top.png
+  
+admin_panel:
+  type: single
+  file: admin_panel.png
+
+xp:
+  type: single
+  file: xp.png
+
+xpbar:
+  type: listener
+  file: xpbar.png
+  split: 25
+  split-type: left
+  setting:
+   listener:
+     class: exp
+
+health_bar:
+  type: single
+  file: bars/health_bar.png
+  
+hunger_bar:
+  type: single
+  file: bars/hunger_bar.png
+  
+armor_bar:
+  type: single
+  file: bars/armor_bar.png
+  
+air_bar:
+  type: single
+  file: bars/air_bar.png
+  
+shine_health:
+  type: sequence
+  files:
+    - effects/shine_health.png:10
+    - effects/shine_blank.png:10
+
+shine_health:
+  type: sequence
+  files:
+    - effects/shine_health.png:10
+    - effects/shine_blank.png:10
+    
+shine_hunger:
+  type: sequence
+  files:
+    - effects/shine_hunger.png:10
+    - effects/shine_blank.png:10
+    
+shine_armor:
+  type: sequence
+  files:
+    - effects/shine_armor.png:10
+    - effects/shine_blank.png:10
+    
+shine_air:
+  type: sequence
+  files:
+    - effects/shine_air.png:10
+    - effects/shine_blank.png:10
+
+health:
+  type: listener
+  file: bars/health.png
+  split: 25
+  split-type: left
+  setting:
+   listener:
+     class: health
+
+hunger:
+  type: listener
+  file: bars/hunger.png
+  split: 25
+  split-type: left
+  setting:
+   listener:
+     class: food
+
+armor:
+  type: listener
+  file: bars/armor.png
+  split: 25
+  split-type: left
+  setting:
+    listener:
+      class: armor
+
+air:
+  type: listener
+  file: bars/air.png
+  split: 25
+  split-type: left
+  setting:
+    listener:
+      class: air
+
+
+
+
+entity_health_empty_image:
+  type: single
+  file: "attack_assets/entity_empty_bar.png"
+
+entity_health_yellow_image:
+  type: listener
+  split-type: left
+  split: 25
+  file: "attack_assets/entity_yellow_bar.png"
+  setting:
+    listener:
+      class: entity_health
+      lazy: true
+      delay: 10
+      initial-value: entity_last_health_percentage
+
+entity_health_red_image:
+  type: listener
+  split-type: left
+  split: 25
+  file: "attack_assets/entity_red_bar.png"
+  setting:
+    listener:
+      class: entity_health
+
+
+
+afk_panel:
+  type: single
+  file: afk/afk_panel.png

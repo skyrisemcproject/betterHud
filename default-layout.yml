@@ -1,0 +1,610 @@
+playerheads:
+  heads:
+    0:
+      name: playerheads
+      layer: 1
+      x: 19
+      y: 68
+
+acompass:
+  images:
+    1:
+      name: acompass
+      scale: 1
+      layer: 0
+      x: 0
+      y: 60
+
+top:
+  images:
+    1:
+      name: top
+      layer: 0
+      x: 80
+      y: 65
+
+pings:
+  texts:
+    1:
+      name: default_font
+      pattern: "<image:pings_green> <green>[papi:player_ping] ᴍꜱ"
+      align: left
+      layer: 1
+      x: 109
+      y: 70
+      conditions:
+        1:
+          first: "(number)papi:player_ping"
+          second: "'(number)120'"
+          operation: '<='
+    2:
+      name: default_font
+      pattern: "<image:pings_yellow> <yellow>[papi:player_ping] ᴍꜱ"
+      align: left
+      layer: 1
+      x: 109
+      y: 70
+      conditions:
+        1:
+          first: "(number)papi:player_ping"
+          second: "'(number)120'"
+          operation: '>'
+          gate: and
+        2:
+          first: "(number)papi:player_ping"
+          second: "'(number)240'"
+          operation: '<'
+    3:
+      name: default_font
+      pattern: "<image:pings_red> <red>[papi:player_ping] ᴍꜱ"
+      align: left
+      layer: 1
+      x: 109
+      y: 70
+      conditions:
+        1:
+          first: "(number)papi:player_ping"
+          second: "'(number)240'"
+          operation: '>'
+
+
+name:
+  texts:
+    1:
+      name: default_font
+      pattern: "<white>[name]"
+      align: left
+      layer: 2
+      x: 48
+      y: 70
+ 
+xpbar:
+  images:
+    1:
+      name: xpbar
+      align: left
+      layer: 1
+      x: 82
+      y: 100
+    2:
+      name: xp
+      align: left
+      layer: 0
+      x: 81
+      y: 99
+  texts:
+    1:
+      name: default_font
+      pattern: "<white>LvL [papi:player_level]"
+      align: left
+      layer: 1
+      x: 88
+      y: 102
+ 
+coords:
+  texts:
+    1:
+      name: default_font
+      pattern: "<image:location> X <#D0D0D0>[papi:player_x] <white>Y <#D0D0D0>[papi:player_y] <white>Z <#D0D0D0>[papi:player_z]"
+      background: background
+      align: center
+      layer: 1
+      x: 0
+      y: 11
+ 
+clock:
+  texts:
+    1:
+      name: default_font
+      pattern: "[papi:server_time_HH:mm a - d L y]"
+      background: background
+      align: right
+      layer: 1
+      x: -2
+      y: -17
+
+vote:
+  texts:
+    1:
+      name: default_font
+      pattern: "<image:vote> Vote Party: <#D0D0D0>0<white>//<#D0D0D0>50"
+      background: background
+      align: right
+      layer: 1
+      x: -2
+      y: -38
+
+job:
+  texts:
+    1:
+      name: default_font
+      pattern: "<image:job> Job: <#D0D0D0>Miner"
+      background: background
+      align: right
+      layer: 1
+      x: -2
+      y: -59
+
+moneys:
+  texts:
+    1:
+      name: default_font
+      pattern: "<image:moneys> <#D0D0D0>[papi:vault_eco_balance_formatted]"      # You can use placeholder for balance. Example: [papi:vault_eco_balance_formatted]
+      align: left
+      layer: 1
+      x: 48
+      y: 83
+      
+coin:
+  texts:
+    1:
+      name: default_font
+      pattern: "<image:coin> <#EAB3F3>0"      # You can use placeholder for balance. Example: [papi:vault_eco_balance_formatted]
+      align: right
+      layer: 1
+      x: 145
+      y: 83
+      
+
+health:
+  images:
+    1:
+      name: health_bar
+      x: 44
+      y: 115
+    2:
+      name: health
+      x: 44
+      y: 115
+    3:
+      name: shine_health
+      x: 44
+      y: 115
+      conditions:
+        1:
+          first: "(number)health"
+          second: "'(number)10'"
+          operation: '<='
+    4:
+      name: absorp
+      x: 44
+      y: 115
+      conditions:
+        1:
+          first: "(number)absorption"
+          second: "'(number)0'"
+          operation: '>'
+    5:
+      name: absorp_bar
+      x: 44
+      y: 115
+      conditions:
+        1:
+          first: "(number)absorption"
+          second: "'(number)0'"
+          operation: '>'
+
+hunger:
+  images:
+    1:
+      name: hunger_bar
+      x: 118
+      y: 115
+    2:
+      name: hunger
+      x: 118
+      y: 115
+    3:
+      name: shine_hunger
+      x: 118
+      y: 115
+      conditions:
+        1:
+          first: "(number)food"
+          second: "'(number)10'"
+          operation: '<='
+      
+armor:
+  images:
+    1:
+      name: armor_bar
+      x: 118
+      y: 71
+      layer: 0
+      conditions:
+        1:
+          first: "(number)armor"
+          second: "'(number)0'"
+          operation: '>'
+    2:
+      name: armor
+      x: 118
+      y: 71
+      conditions:
+        1:
+          first: "(number)armor"
+          second: "'(number)0'"
+          operation: '>'
+    3:
+      name: shine_armor
+      x: 118
+      y: 71
+      conditions:
+        1:
+          first: "(number)armor"
+          second: "'(number)10'"
+          operation: '<='
+          gate: and
+        2:
+          first: "(number)armor"
+          second: "'(number)0'"
+          operation: '>'
+      
+air:
+  images:
+    1:
+      name: air_bar
+      x: 44
+      y: 71
+      conditions:
+        1:
+          first: "(number)air"
+          second: "'(number)300'"
+          operation: '<'
+    2:
+      name: air
+      x: 44
+      y: 71
+      conditions:
+        1:
+          first: "(number)air"
+          second: "'(number)300'"
+          operation: '<'
+    3:
+      name: shine_air
+      x: 44
+      y: 71
+      conditions:
+        1:
+          first: "(number)air"
+          second: "'(number)150'"
+          operation: '<='
+          gate: and
+        2:
+          first: "(number)air"
+          second: "'(number)300'"
+          operation: '<'
+
+
+
+
+
+
+
+admin_panel:
+  images:
+    1:
+      name: admin_panel
+      x: -83
+      y: 65
+      conditions:
+        1:
+          first: "papi:luckperms_check_permission_hud.admin"
+          second: "'yes'"
+          operation: '=='
+  texts:
+    1:
+      name: default_font
+      pattern: "<#D0D0D0>Server Admin Panel"
+      align: left
+      x: -49
+      y: 75
+      conditions:
+        1:
+          first: "papi:luckperms_check_permission_hud.admin"
+          second: "'yes'"
+          operation: '=='
+      
+tps:
+  texts:
+    1:
+      name: default_font
+      pattern: "<image:ping_green> <white>[papi:server_tps_1] <white>TPS"
+      align: right
+      x: -15
+      y: 95
+      conditions:
+        1:
+          first: "(number)papi:server_tps_1"
+          second: "'(number)21'"
+          operation: '<='
+          gate: and
+        2:
+          first: "papi:luckperms_check_permission_hud.admin"
+          second: "'yes'"
+          operation: '=='
+          
+    2:
+      name: default_font
+      pattern: "<image:ping_yellow> <yellow>[papi:server_tps_1] <white>TPS"
+      align: right
+      x: -15
+      y: 95
+      conditions:
+        1:
+          first: "(number)papi:server_tps_1"
+          second: "'(number)17'"
+          operation: '<'
+          gate: and
+        2:
+          first: "(number)papi:server_tps_1"
+          second: "'(number)14'"
+          operation: '>'
+          gate: and
+        3:
+          first: "papi:luckperms_check_permission_hud.admin"
+          second: "'yes'"
+          operation: '=='
+    3:
+      name: default_font
+      pattern: "<image:ping_red> <red>[papi:server_tps_1] <white>TPS"
+      align: right
+      x: -15
+      y: 95
+      conditions:
+        1:
+          first: "(number)papi:server_tps_1"
+          second: "'(number)14'"
+          operation: '<'
+          gate: and
+        2:
+          first: "papi:luckperms_check_permission_hud.admin"
+          second: "'yes'"
+          operation: '=='
+          
+online:
+  texts:
+    1:
+      name: default_font
+      pattern: "Online: <image:online> <green>[papi:server_online]<gray>//<green>[papi:server_max_players]"
+      align: left
+      x: -150
+      y: 95
+      conditions:
+        1:
+          first: "papi:luckperms_check_permission_hud.admin"
+          second: "'yes'"
+          operation: '=='
+
+uptime:
+  texts:
+    1:
+      name: default_font
+      pattern: "Uptime: <#D0D0D0>[papi:server_uptime]"
+      align: center
+      x: -75
+      y: 110
+      conditions:
+        1:
+          first: "papi:luckperms_check_permission_hud.admin"
+          second: "'yes'"
+          operation: '=='
+
+ram:
+  texts:
+    1:
+      name: default_font
+      pattern: "<white>RAM: <green>[papi:server_ram_used]MB<gray>//<green>[papi:server_ram_max]MB"
+      align: center
+      x: -79
+      y: 126
+      conditions:
+        1:
+          first: "(number)papi:server_ram_used"
+          second: "'(number)3012'"
+          operation: '<='
+          gate: and
+        2:
+          first: "papi:luckperms_check_permission_hud.admin"
+          second: "'yes'"
+          operation: '=='
+    2:
+      name: default_font
+      pattern: "RAM: <yellow>[papi:server_ram_used]MB<gray>//<yellow>[papi:server_ram_max]MB"
+      align: center
+      x: -79
+      y: 126
+      conditions:
+        1:
+          first: "(number)papi:server_ram_used"
+          second: "'(number)3012'"
+          operation: '>='
+          gate: and
+        2:
+          first: "(number)papi:server_ram_used"
+          second: "'(number)4520'"
+          operation: '<'
+          gate: and
+        3:
+          first: "papi:luckperms_check_permission_hud.admin"
+          second: "'yes'"
+          operation: '=='
+    3:
+      name: default_font
+      pattern: "RAM: <red>[papi:server_ram_used]MB<gray>//<red>[papi:server_ram_max]MB"
+      align: center
+      x: -79
+      y: 126
+      conditions:
+        1:
+          first: "(number)papi:server_ram_used"
+          second: "'(number)5020'"
+          operation: '>'
+          gate: and
+        2:
+          first: "papi:luckperms_check_permission_hud.admin"
+          second: "'yes'"
+          operation: '=='
+
+
+whitelists:
+  texts:
+    1:
+      name: default_font
+      pattern: "WhiteList: <#D0D0D0>[papi:server_has_whitelist]"
+      layer: 1
+      align: center
+      x: -79
+      y: 140
+      conditions:
+        1:
+          first: "papi:luckperms_check_permission_hud.admin"
+          second: "'yes'"
+          operation: '=='
+
+
+
+
+entity_image:
+  images:
+    1:
+      name: entity_health_empty_image
+      scale: 2.0
+      x: 0
+      y: -100
+    2:
+      name: entity_health_yellow_image
+      scale: 2.0
+      x: 1
+      y: -98
+    3:
+      name: entity_health_red_image
+      scale: 2.0
+      x: 1
+      y: -98
+entity_text:
+  texts:
+    1:
+      name: entity_font
+      pattern: "<#ffffff>[entity_name]"
+      placeholder-string-format:
+        number: "#,###"
+      x: 0
+      y: -110
+      scale: 0.5
+      align: center
+      layer: 1
+      outline: true
+    2:
+      name: entity_font
+      pattern: "<#ffffff>HP [entity_health]//[entity_max_health]"
+      placeholder-string-format:
+        number: "#,###"
+      x: 0
+      y: -97
+      scale: 0.5
+      layer: 1
+      align: center
+      outline: true
+       
+
+
+
+
+
+afk_panel:
+  images:
+    1:
+      name: afk_panel
+      x: 0
+      y: -130
+      conditions:
+        1:
+          first: "papi:essentials_afk"
+          second: "'yes'"
+          operation: '=='
+
+
+
+
+  texts:
+    1:
+      name: default_font
+      pattern: "<white>ᴀ<#D0D0D0>ᴡᴀʏ <white>ꜰ<#D0D0D0>ʀᴏᴍ <white>ᴋ<#D0D0D0>ᴇʏʙᴏᴀʀᴅ"
+      align: center
+      layer: 1
+      x: 90
+      y: -120
+      conditions:
+        1:
+          first: "papi:essentials_afk"
+          second: "'yes'"
+          operation: '=='
+    2:
+      name: default_font
+      pattern: "<gray>You are seeing this screen"
+      align: center
+      layer: 1
+      x: 90
+      y: -105
+      conditions:
+        1:
+          first: "papi:essentials_afk"
+          second: "'yes'"
+          operation: '=='
+    3:
+      name: default_font
+      pattern: "<gray>because you are away from the"
+      align: center
+      layer: 1
+      x: 90
+      y: -95
+      conditions:
+        1:
+          first: "papi:essentials_afk"
+          second: "'yes'"
+          operation: '=='
+    4:
+      name: default_font
+      pattern: "<gray>keyboard."
+      align: center
+      layer: 1
+      x: 90
+      y: -85
+      conditions:
+        1:
+          first: "papi:essentials_afk"
+          second: "'yes'"
+          operation: '=='
+    5:
+      name: default_font
+      pattern: "<#FFFFFF>First Join: <#D0D0D0>[papi:player_first_played_formatted]"
+      align: center
+      layer: 1
+      x: 90
+      y: -65
+      conditions:
+        1:
+          first: "papi:essentials_afk"
+          second: "'yes'"
+          operation: '=='

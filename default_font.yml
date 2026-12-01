@@ -1,0 +1,51 @@
+default_font:
+  scale: 8
+  merge-default-bitmap: true
+  images:
+    pings_green:
+      name: "icons/pings_green.png"
+      x: 0
+      y: 0
+    pings_yellow:
+      name: "icons/pings_yellow.png"
+      x: 0
+      y: 0
+    pings_red:
+      name: "icons/pings_red.png"
+      x: 0
+      y: 0
+    location:
+      name: "icons/location.png"
+      scale: 0.9
+      x: 0
+      y: 2
+    job:
+      name: "icons/job.png"
+      scale: 0.9
+      x: 0
+      y: 3
+    vote:
+      name: "icons/vote.png"
+      scale: 0.8
+      x: 0
+      y: 1
+    coin:
+      name: "icons/coin.png"
+      scale: 0.7
+      x: 0
+      y: 0
+    moneys:
+      name: "icons/moneys.png"
+      scale: 0.7
+      x: 0
+      y: 0
+    online:
+      name: "icons/online.png"
+      scale: 0.7
+      x: 0
+      y: 0
+    ram:
+      name: "icons/ram.png"
+      scale: 0.7
+      x: 0
+      y: 3
